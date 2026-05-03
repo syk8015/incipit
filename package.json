@@ -1,0 +1,31 @@
+{
+  "name": "incipit-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.63",
+    "@ai-sdk/google": "^3.0.55",
+    "@ai-sdk/react": "^3.0.139",
+    "@monaco-editor/react": "^4.7.0",
+    "@supabase/supabase-js": "^2.99.3",
+    "@webcontainer/api": "^1.6.1",
+    "ai": "^6.0.137",
+    "framer-motion": "^12.38.0",
+    "next": "16.2.1",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
